@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=40&duration=3000&pause=300&color=00FF41&background=000000&center=true&vCenter=true&width=500&lines=BIENVENIDO_A_LA_MATRIX;GSUS0001_ONLINE;ACCESO_TOTAL_AUTORIZADO" alt="GSUS0001" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=40&duration=3000&pause=300&color=00FF41&background=000000&center=true&vCenter=true&width=500&lines=BIENVENIDO_A_LA_MATRIX;ELJUANI2819_ONLINE;ACCESO_TOTAL_AUTORIZADO" alt="ELJUANI2819" />
 
   ## `> INICIALIZANDO INTERFAZ DE USUARIO...`
 </div>
@@ -9,7 +9,7 @@
 
 ## 💾 `$ SYSTEM_INFO`
 ```bash
-> Usuario    : Gsus0001
+> Usuario    : elJuani2819
 > Ubicación  : [ROOT/UTN_SAN_RAFAEL]
 > Sistema    : Linux_Kernel_Cyberpunk_v2026
 > Status     : Conectado a la red neuronal
